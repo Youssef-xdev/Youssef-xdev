@@ -32,6 +32,8 @@ class YoussefAhmed:
 
     def fun_facts(self):
         return [
+            "Running on coffee and rocket fuel ⛽",
+            "Houston, we have a problem... it's a missing semicolon 🛰️",
             "I debug better after 2 AM ☕",
             "My models overfit. I don't.",
             "Every bug is just an undocumented feature",
@@ -39,8 +41,6 @@ class YoussefAhmed:
             "Gravity is just a bug I haven't fixed yet 🚀",
             "I look at the stars and think: nice dataset ✨",
             "My code and rockets have one thing in common: both crash in testing 💥",
-            "Houston, we have a problem... it's a missing semicolon 🛰️",
-            "Running on coffee and rocket fuel ⛽",
             "Debugging is just mission control for my own mistakes 🎧",
         ]
 ```
